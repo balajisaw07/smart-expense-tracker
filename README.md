@@ -33,7 +33,7 @@ A RESTful API for managing personal expenses — add, view, filter, summarize, a
 ### **Step 1: Clone the Repository**
 
 ```bash
-git clone https://github.com/<your-username>/smart-expense-tracker.git
+git clone https://github.com/balajisaw07/smart-expense-tracker.git
 cd smart-expense-tracker
 ```
 
